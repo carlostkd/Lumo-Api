@@ -3,15 +3,15 @@
 
 <div align="center">
 
-## 01.04.2026
+## 10.12.2026
 
 ## 📢 Important Update
 
-Since Proton is about to release the Official Lumo Api this repository and all Lumo Api repositories will no longer be maintained.
+Since Proton as been released the Official Lumo Api this repository and all Lumo Api repositories will no longer be maintained.
 
-You can get an [API KEY](https://carlostkd.ch/api-tracker/keys.php)
+You can get api config files here [API KEY](https://api.carlostkd.ch)
 
-You can Follow the Api developement alongside with some apps that are using the official API ->> : [HERE](https://carlostkd.ch/api-tracker/)
+You can Follow the Api developement alongside with some apps that are using the official API ->> : [HERE](https://carlostkd.ch/api-tracker/debug.php)
 
 # Released ProtonSync 
 You can now sync your contacts and calendar with native Android contacts and calendar [link](https://github.com/carlostkd/ProtonSync)
